@@ -1,0 +1,184 @@
+/* ════════════════════════════════════════════════════════════
+   Dependency Graph Component — Light & Dark Theme Support
+   ════════════════════════════════════════════════════════════ */
+.dep-graph {
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border-default);
+  border-bottom: 1px solid var(--border-default);
+  transition: background-color 0.25s ease;
+}
+
+.dep-header {
+  text-align: center;
+  margin-bottom: var(--sp-10);
+}
+.dep-header .section-subheading { margin-inline: auto; }
+
+/* Frame Card */
+.dep-card {
+  background: var(--bg-base);
+  border: 1px solid var(--border-default);
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.dep-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--sp-3) var(--sp-5);
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-default);
+}
+
+.dep-title {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  font-size: var(--text-xs);
+  color: var(--text-primary);
+}
+
+/* Body Split */
+.dep-body {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  min-height: 360px;
+}
+@media (max-width: 800px) {
+  .dep-body { grid-template-columns: 1fr; }
+}
+
+.dep-nodes-list {
+  background: var(--bg-surface);
+  border-right: 1px solid var(--border-default);
+  display: flex;
+  flex-direction: column;
+}
+@media (max-width: 800px) {
+  .dep-nodes-list { border-right: none; border-bottom: 1px solid var(--border-default); }
+}
+
+.dep-list-header {
+  padding: var(--sp-3) var(--sp-4);
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+}
+
+.dep-node-item {
+  padding: var(--sp-4);
+  border-bottom: 1px solid var(--border-subtle);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: all var(--t-fast);
+}
+.dep-node-item:hover { background: var(--bg-hover); }
+.dep-node-item--selected {
+  background: var(--accent-light);
+  border-left: 3px solid var(--accent);
+}
+
+.dep-node-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dep-node-name {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.dep-node-ver {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--text-muted);
+}
+
+/* Right Detail Viewer */
+.dep-detail-viewer {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-base);
+}
+
+.dep-detail-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--sp-4) var(--sp-6);
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-default);
+}
+
+.dep-detail-title {
+  font-size: var(--text-lg);
+  font-weight: 600;
+}
+
+.dep-detail-body {
+  padding: var(--sp-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+  flex: 1;
+}
+
+.dep-notes {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.dep-impact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-4);
+}
+@media (max-width: 600px) {
+  .dep-impact-grid { grid-template-columns: 1fr; }
+}
+
+.dep-impact-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--r-md);
+  padding: var(--sp-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.dep-box-label {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.06em;
+}
+
+.dep-box-list {
+  padding-left: var(--sp-4);
+  font-size: var(--text-xs);
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dep-footer-hint {
+  margin-top: auto;
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--border-default);
+  font-size: 0.6875rem;
+  color: var(--text-muted);
+}

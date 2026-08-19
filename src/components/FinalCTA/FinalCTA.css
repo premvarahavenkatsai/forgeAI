@@ -1,0 +1,88 @@
+/* ════════════════════════════════════════════════════════════
+   Final CTA Component — Light Studio Aesthetic
+   ════════════════════════════════════════════════════════════ */
+.final-cta {
+  background: var(--bg-base);
+}
+
+.cta-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--r-2xl);
+  padding: var(--sp-12) var(--sp-8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.cta-content {
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-8);
+}
+
+.cta-heading {
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+}
+
+.cta-subtext {
+  font-size: var(--text-base);
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.cta-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: var(--sp-2);
+}
+
+/* Embedded Dark Terminal Box */
+.cta-terminal {
+  width: min(580px, 94%);
+  background: var(--editor-bg);
+  border: 1px solid var(--editor-border);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  text-align: left;
+  box-shadow: var(--shadow-dark-workspace);
+  color: var(--editor-text);
+}
+
+.cta-terminal-header {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3);
+  background: var(--editor-surface);
+  border-bottom: 1px solid var(--editor-border);
+  font-size: 0.6875rem;
+  color: var(--editor-muted);
+}
+
+.cta-dots { display: flex; gap: 4px; }
+.cta-dot { width: 8px; height: 8px; border-radius: 50%; }
+.cta-dot--red { background: #EF4444; }
+.cta-dot--yellow { background: #F59E0B; }
+.cta-dot--green { background: #10B981; }
+
+.cta-terminal-body {
+  padding: var(--sp-4);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.65;
+  color: #34D399;
+  margin: 0;
+}

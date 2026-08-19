@@ -1,0 +1,127 @@
+.st-container {
+  width: 100%;
+  background: var(--viz-surface, #11131A);
+  border: 1px solid var(--viz-border, #1E2130);
+  border-radius: var(--r-md, 8px);
+  padding: 0.75rem 1rem;
+  overflow: hidden;
+}
+
+.st-scroll-area {
+  overflow-x: auto;
+  padding: 0.5rem 0;
+  width: 100%;
+  scrollbar-width: thin;
+  scrollbar-color: var(--viz-border, #1E2130) transparent;
+}
+
+.st-scroll-area::-webkit-scrollbar {
+  height: 4px;
+}
+
+.st-scroll-area::-webkit-scrollbar-thumb {
+  background: var(--viz-border, #1E2130);
+  border-radius: 2px;
+}
+
+.st-track {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  min-width: max-content;
+  position: relative;
+  padding: 0 1rem;
+}
+
+/* Horizontal connector line behind the dots */
+.st-track::before {
+  content: '';
+  position: absolute;
+  top: 24px; /* Center of the dot */
+  left: 2rem;
+  right: 2rem;
+  height: 2px;
+  background: var(--viz-border, #1E2130);
+  z-index: 1;
+}
+
+.st-dot-wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 2;
+  width: 36px;
+  transition: transform 0.15s ease;
+}
+
+.st-dot-wrap:hover {
+  transform: scale(1.1);
+}
+
+.st-dot-num {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.625rem;
+  font-weight: 700;
+  color: var(--viz-muted, #4B5280);
+  margin-bottom: 0.25rem;
+  transition: color 0.15s ease;
+}
+
+.st-dot-wrap--active .st-dot-num {
+  color: var(--viz-accent, #5C7CFA);
+}
+
+.st-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--viz-surface, #11131A);
+  border: 2px solid var(--viz-border, #1E2130);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 0 0 4px var(--viz-surface, #11131A);
+}
+
+.st-dot--passed {
+  border-color: #5C7CFA;
+  background: rgba(92, 124, 250, 0.2);
+}
+
+.st-dot--active {
+  border-color: #5C7CFA;
+  background: #5C7CFA;
+  transform: scale(1.2);
+  box-shadow: 0 0 0 4px var(--viz-surface, #11131A), 0 0 10px rgba(92, 124, 250, 0.6);
+}
+
+.st-dot--transition {
+  border-color: #A78BFA;
+  background: rgba(167, 139, 250, 0.2);
+}
+
+.st-dot--complete {
+  border-color: #34D399;
+  background: #34D399;
+  box-shadow: 0 0 0 4px var(--viz-surface, #11131A), 0 0 8px rgba(52, 211, 153, 0.4);
+}
+
+.st-dot-label {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.5rem;
+  font-weight: 600;
+  color: var(--viz-muted, #4B5280);
+  margin-top: 0.35rem;
+  text-transform: uppercase;
+  max-width: 48px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.st-dot-wrap--active .st-dot-label {
+  color: #E2E8F0;
+}

@@ -1,0 +1,120 @@
+/* ════════════════════════════════════════════════════════════
+   Questions Section — Editorial Light Aesthetic
+   ════════════════════════════════════════════════════════════ */
+.questions-section {
+  background: var(--bg-base);
+}
+
+.q-header {
+  text-align: center;
+  margin-bottom: var(--sp-10);
+}
+.q-header .section-subheading { margin-inline: auto; }
+
+.q-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: var(--sp-8);
+  align-items: center;
+}
+@media (max-width: 850px) {
+  .q-grid { grid-template-columns: 1fr; gap: var(--sp-6); }
+}
+
+.q-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.q-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: var(--sp-4) var(--sp-5);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--r-lg);
+  text-align: left;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--t-fast);
+}
+.q-item:hover {
+  border-color: var(--border-strong);
+  transform: translateX(2px);
+}
+.q-item--active {
+  background: var(--accent-light);
+  border-color: var(--accent);
+  box-shadow: var(--shadow-card);
+}
+
+.q-tag {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.q-text {
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Answer Card */
+.q-answer-card {
+  background: var(--editor-bg);
+  border: 1px solid var(--editor-border);
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-dark-workspace);
+  color: var(--editor-text);
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+}
+
+.q-answer-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--sp-3) var(--sp-5);
+  background: var(--editor-surface);
+  border-bottom: 1px solid var(--editor-border);
+}
+
+.q-answer-content {
+  padding: var(--sp-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  flex: 1;
+}
+
+.q-ans-title {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--editor-text);
+}
+
+.q-ans-text {
+  font-size: var(--text-sm);
+  color: #94A3B8;
+  line-height: 1.6;
+}
+
+.q-code-preview {
+  background: var(--editor-surface);
+  border: 1px solid var(--editor-border);
+  border-radius: var(--r-md);
+  padding: var(--sp-4);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--editor-code);
+  margin-top: auto;
+}

@@ -1,0 +1,144 @@
+.pc-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .pc-container {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+}
+
+.pc-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pc-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  border-radius: var(--r-md, 8px);
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+  height: 38px;
+  padding: 0 1rem;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid transparent;
+}
+
+.pc-btn svg {
+  flex-shrink: 0;
+}
+
+.pc-btn--primary {
+  background: var(--viz-accent, #5C7CFA);
+  color: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(92, 124, 250, 0.3);
+}
+
+.pc-btn--primary:hover {
+  background: #4C6EF5;
+  box-shadow: 0 4px 12px rgba(92, 124, 250, 0.4);
+}
+
+.pc-btn--playing {
+  background: rgba(248, 113, 113, 0.15);
+  color: #F87171;
+  border-color: rgba(248, 113, 113, 0.3);
+  box-shadow: none;
+}
+
+.pc-btn--playing:hover {
+  background: rgba(248, 113, 113, 0.25);
+  box-shadow: none;
+}
+
+.pc-btn--secondary {
+  background: var(--viz-panel, #181B24);
+  border-color: var(--viz-border, #1E2130);
+  color: #E2E8F0;
+}
+
+.pc-btn--secondary:hover {
+  background: var(--viz-border, #1E2130);
+  color: #FFFFFF;
+}
+
+/* Speed Selector */
+.pc-speed-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pc-speed-lbl {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.625rem;
+  font-weight: 700;
+  color: var(--viz-muted, #4B5280);
+  letter-spacing: 0.08em;
+}
+
+.pc-speed-btns {
+  display: flex;
+  background: var(--viz-surface, #11131A);
+  border: 1px solid var(--viz-border, #1E2130);
+  border-radius: var(--r-md, 8px);
+  padding: 2px;
+}
+
+.pc-speed-btn {
+  background: transparent;
+  border: none;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--viz-muted, #4B5280);
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--r-sm, 4px);
+  transition: all 0.15s ease;
+}
+
+.pc-speed-btn:hover {
+  color: #E8EAF2;
+}
+
+.pc-speed-btn.active {
+  background: var(--viz-panel, #181B24);
+  color: var(--viz-accent, #5C7CFA);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Keyboard Shortcuts indicator */
+.pc-shortcuts {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.6875rem;
+  color: var(--viz-muted, #4B5280);
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .pc-shortcuts {
+    display: block;
+  }
+}
+
+.shortcut-tag {
+  background: var(--viz-panel, #181B24);
+  border: 1px solid var(--viz-border, #1E2130);
+  color: #94A3B8;
+  padding: 1px 4px;
+  border-radius: 3px;
+  font-weight: bold;
+}

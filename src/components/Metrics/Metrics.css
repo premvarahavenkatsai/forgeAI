@@ -1,0 +1,101 @@
+/* ════════════════════════════════════════════════════════════
+   Metrics / Engineering Signals Component — Studio Theme
+   ════════════════════════════════════════════════════════════ */
+.metrics {
+  background: var(--bg-base);
+  transition: background-color 0.25s ease;
+}
+
+.metrics-header {
+  text-align: center;
+  margin-bottom: var(--sp-10);
+}
+.metrics-header .section-subheading { margin-inline: auto; }
+
+.metrics-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.metrics-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--sp-3) var(--sp-5);
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--border-default);
+  font-size: var(--text-xs);
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.metrics-grid {
+  padding: var(--sp-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+}
+
+.metric-row {
+  display: grid;
+  grid-template-columns: 240px 1fr 120px;
+  align-items: center;
+  gap: var(--sp-4);
+}
+@media (max-width: 640px) {
+  .metric-row {
+    grid-template-columns: 1fr auto;
+    row-gap: var(--sp-1);
+  }
+  .metric-bar-wrapper { grid-column: 1 / -1; }
+}
+
+.metric-info {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.metric-name {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.metric-bar-wrapper {
+  height: 8px;
+  background: var(--bg-elevated);
+  border-radius: var(--r-full);
+  overflow: hidden;
+  border: 1px solid var(--border-default);
+}
+
+.metric-bar {
+  height: 100%;
+  border-radius: var(--r-full);
+  background: var(--accent);
+  transition: width 0.8s ease-out;
+}
+
+.metric-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--sp-2);
+}
+
+.metric-val {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.metric-trend {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--text-muted);
+}
